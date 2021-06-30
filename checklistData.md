@@ -6,6 +6,8 @@
 
 # Checklist Data
 
+**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/checklist-data).**
+
 ## Table of contents
 + [Introduction](checklistData#introduction)
 + [How to transform your data into checklist data](checklistData#how-to-transform-your-data-into-checklist-data)

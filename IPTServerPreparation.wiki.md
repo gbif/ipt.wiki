@@ -1,5 +1,7 @@
 # How To Prepare Your IPT Server
 
+**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/installation).**
+
 ## Introduction
 
 Since the IPT ships as a `.war` file, installing the IPT consists of deploying the `.war` file in a servlet container such as Tomcat.

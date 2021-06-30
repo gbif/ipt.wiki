@@ -1,4 +1,7 @@
 # Best Practices in Publishing Species Checklists
+
+**This IPT wiki is no longer maintained.  Please refer to the same page in the [IPT User Manual](https://ipt.gbif.org/manual/best-practices-checklists)**
+
 <sup>Version 2.0</sup>
 
 <img src='https://github.com/gbif/ipt/wiki/gbif-ipt-docs/figures/cover_art_stilt.png' align="right" width="300" height="250" />

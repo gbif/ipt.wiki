@@ -1,5 +1,7 @@
 # Data Hosting Centres
 
+**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/data-hosting-centres).**
+
 ## Table of Contents
 + [[Introduction|dataHostingCentres#introduction]]
 + [[Data Hosting Centre Criteria|dataHostingCentres#data-hosting-centre-criteria]]

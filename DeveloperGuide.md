@@ -1,5 +1,7 @@
 ## Developer Guidelines ##
 
+**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/developer-guide).**
+
 Developers new to the IPT codebase should follow the guidelines and best-practices outlines below:
 
 ### Git ###

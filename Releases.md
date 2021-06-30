@@ -1,5 +1,7 @@
 # Releases
 
+**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/releases).**
+
 ### **2.4.0** - July 2019
 
 *   [Download](https://repository.gbif.org/content/groups/gbif/org/gbif/ipt/2.4.0/ipt-2.4.0.war "Dowload IPT v2.4.0") / [Notes](https://github.com/gbif/ipt/wiki/IPTReleaseNotes233.wiki "IPT v2.4.0 Release Notes")

@@ -1,5 +1,7 @@
 # FAQ
 
+**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/faq).**
+
 ## Table of Contents
 + [[Introduction|FAQ.wiki#introduction]]
 + [[Installation|FAQ.wiki#installation]]

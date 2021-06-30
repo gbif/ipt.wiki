@@ -1,5 +1,7 @@
 # Data Quality Checklist
 
+**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/data-quality-checklist).**
+
 ## Table of Contents
 + [[Introduction| dataQualityChecklist#introduction]]
 + [[Instructions| dataQualityChecklist#instructions]]

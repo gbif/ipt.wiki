@@ -1,5 +1,7 @@
 # Welcome to the IPT wiki
 
+**This IPT wiki is no longer maintained.  Please refer to the [IPT User Manual](https://ipt.gbif.org/manual/).**
+
 Here you can find the [[IPT User Manual|IPT2ManualNotes.wiki]] and a variety of other valuable resources.
 
 ## New version with security update released!

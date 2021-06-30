@@ -1,4 +1,4 @@
-
+**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/database-connection).**
 
 This section provides information about the source database types supported by the IPT
 

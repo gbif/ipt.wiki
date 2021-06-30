@@ -1,5 +1,7 @@
 # Install Tomcat on Mac OS X
 
+**This IPT wiki is no longer maintained.  Please refer to the [IPT User Manual](https://ipt.gbif.org/manual/).**
+
 *Apple no longer sell servers, or server software for Apple computers. This guide is probably only useful for IPT developers using a Mac.*
 
 # Table of Contents

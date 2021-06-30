@@ -1,5 +1,7 @@
 # How to Translate
 
+**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/translations).**
+
 ## Introduction
 The IPT user interface and user manual both need internationalisation. Internationalisation is a community effort, and everyone is welcome to join.
 

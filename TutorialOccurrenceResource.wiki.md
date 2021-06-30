@@ -1,6 +1,7 @@
 # Tutorial - Create a Darwin Core Occurrence Resource
 # Table of Contents
 
+**This IPT wiki is no longer maintained.  Please refer to the [IPT User Manual](https://ipt.gbif.org/manual/)**
 
 This tutorial explains how to create an example resource, install extensions, import source data, map source data fields to the extension, create data value translations, and publish the resource.
 

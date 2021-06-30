@@ -6,6 +6,8 @@
 
 # Sampling Event Data
 
+**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/sampling-event-data).**
+
 ## Table of contents
 + [Introduction](samplingEventData#introduction)
 + [How to transform your data into sampling event data](samplingEventData#how-to-transform-your-data-into-sampling-event-data)

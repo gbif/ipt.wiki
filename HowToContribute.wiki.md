@@ -1,5 +1,7 @@
 # How to Contribute
 
+**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/developer-guide).**
+
 ## Table of Contents
 + [[Introduction|HowToContribute.wiki#introduction]]
 + [[Source Code Frameworks|HowToContribute.wiki#source-code-frameworks]]

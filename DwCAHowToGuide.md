@@ -1,4 +1,7 @@
 # Darwin Core Archives – How-to Guide
+
+**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/dwca-guide).**
+
 <sup>Version 2.1</sup>
 
 <img src='https://github.com/gbif/ipt/wiki/gbif-ipt-docs/figures/cover_art_cicindelinae.png' align="right" width="300" height="250" />

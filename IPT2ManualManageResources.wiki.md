@@ -1,5 +1,7 @@
 # The IPT User Manual – Manage Resources Menu
 
+**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/manage-resources).**
+
 This is a section of the main [[IPT Manual|IPT2ManualNotes.wiki]]
 
 # Table of Contents

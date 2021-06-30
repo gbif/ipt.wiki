@@ -1,4 +1,7 @@
 # GBIF Metadata Profile – How-to Guide
+
+**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/gbif-metadata-profile).**
+
 <sup>Version 2.0</sup>
 
 <img src='https://github.com/gbif/ipt/wiki/gbif-ipt-docs/figures/cover_art_adiatum.png' align="right" width="355" height="290" />

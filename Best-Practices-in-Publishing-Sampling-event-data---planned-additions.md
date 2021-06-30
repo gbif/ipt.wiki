@@ -1,4 +1,7 @@
 # Best Practices in Publishing Sampling-event data - planned additions and notes for revision
+
+**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/best-practices-sampling-event-data).**
+
 <sup>Version 2.0</sup>
 
 Additional information that could also be included or was previously included in

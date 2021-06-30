@@ -6,6 +6,8 @@
 
 # Occurrence Data
 
+**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/occurrence-data).**
+
 ## Table of contents
 + [Introduction](occurrenceData#introduction)
 + [How to transform your data into occurrence data](occurrenceData#how-to-transform-your-data-into-occurrence-data)

@@ -6,6 +6,8 @@
 
 # Resource Metadata
 
+**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/resource-metadata).**
+
 ## Table of contents
 + [Introduction](resourceMetadata#introduction)
 + [How to write resource metadata](resourceMetadata#how-to-write-resource-metadata)

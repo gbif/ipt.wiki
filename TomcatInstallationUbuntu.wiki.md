@@ -1,6 +1,8 @@
 # Install Tomcat on Mac OS X
 # Table of Contents
 
+**This IPT wiki is no longer maintained.  Please refer to the [IPT User Manual](https://ipt.gbif.org/manual/).**
+
 This tutorial explains how to install the Apache Tomcat 7 on Ubuntu 14.04. This document is not tested to work with other versions of Tomcat or Java. For complete details, please consult the specific documentation for those software installations.
 
 ## Prerequisites
