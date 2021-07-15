@@ -1,49 +1,47 @@
-_[[Para la versión en español|Inicio]]_
+_[Para la versión en español](https://ipt.gbif.org/manual/es/)_
 
 ---
 
-+ [[Release Notes|IPTReleaseNotes233.wiki]]
-+ [[User Manual|IPT2ManualNotes.wiki]]
-  + [[Table of Contents|IPT2ManualNotes.wiki#table-of-contents]]
-  + [[Getting Started Guide|IPT2ManualNotes.wiki#getting-started-guide]]
-  + [[Quick Reference Guide|IPT2ManualNotes.wiki#quick-reference-guide]]
-  + [[Manage Resources Menu|IPT2ManualManageResources.wiki]]
-  + [[Administration Menu|IPT2ManualAdministration.wiki]]
-+ [[How to Publish Guide|howToPublish]]
-  + [[Resource metadata|resourceMetadata]]
-  + [[Checklist Data|checklistData]]
-  + [[Occurrence Data|occurrenceData]]
-  + [[Sampling Event Data|samplingEventData]]
++ [Release Notes](https://ipt.gbif.org/manual/en/ipt/2.4/release-notes)
++ [User Manual](https://ipt.gbif.org/manual/en/ipt/2.4/)
+  + [Table of Contents](https://ipt.gbif.org/manual/en/ipt/2.4/)
+  + [Getting Started Guide](https://ipt.gbif.org/manual/en/ipt/2.4/getting-started)
+  + [Quick Reference Guide](https://ipt.gbif.org/manual/en/ipt/2.4/quick-reference-guide)
+  + [Manage Resources Menu](https://ipt.gbif.org/manual/en/ipt/2.4/manage-resources)
+  + [Administration Menu](https://ipt.gbif.org/manual/en/ipt/2.4/administration)
++ [How to Publish Guide](https://ipt.gbif.org/manual/en/ipt/2.4/how-to-publish)
+  + [Resource metadata](https://ipt.gbif.org/manual/en/ipt/2.4/resource-metadata)
+  + [Checklist Data](https://ipt.gbif.org/manual/en/ipt/2.4/checklist-data)
+  + [Occurrence Data](https://ipt.gbif.org/manual/en/ipt/2.4/occurrence-data)
+  + [Sampling Event Data](https://ipt.gbif.org/manual/en/ipt/2.4/sampling-event-data)
 + Best Practice Guides
-  + [[Resource metadata|GMPHowToGuide]]
-  + [[Checklist Data|BestPracticesChecklists]]
+  + [Resource metadata](https://ipt.gbif.org/manual/en/ipt/2.4/gbif-metadata-profile)
+  + [Checklist Data](https://ipt.gbif.org/manual/en/ipt/2.4/best-practices-checklists)
   + Occurrence Data (pending)
-  + [[Sampling Event Data|BestPracticesSamplingEventData]]
-+ [[FAQ|FAQ.wiki]]
-+ [[Roadmap|Roadmap]]
-+ [[Version History|Releases]]
-+ [[Statistics|Stats]]
+  + [Sampling Event Data](https://ipt.gbif.org/manual/en/ipt/2.4/best-practices-sampling-event-data)
++ [FAQ](https://ipt.gbif.org/manual/en/ipt/2.4/faq)
++ [Roadmap](https://ipt.gbif.org/manual/en/ipt/2.5/releases)
++ [Version History](https://ipt.gbif.org/manual/en/ipt/2.5/releases)
++ [Statistics](https://ipt.gbif.org/manual/en/ipt/2.5/statistics)
 + How to Customize the IPT
-    - [[Style the IPT|IPT2Customization.wiki]]
-    - [[Adding a New Core|IPT2Core.wiki]]
-    - [[Adding a New License|IPT2License.wiki]]
-    - [[Adding a New User ID Directory|IPT2UserId.wiki]]
+    - [Style the IPT](https://ipt.gbif.org/manual/en/ipt/2.4/customization)
+    - [Adding a New Core](https://ipt.gbif.org/manual/en/ipt/2.4/core)
+    - [Adding a New License](https://ipt.gbif.org/manual/en/ipt/2.4/license)
+    - [Adding a New User ID Directory](https://ipt.gbif.org/manual/en/ipt/2.4/user-id)
 + How to Contribute
-    - [[For Translators|HowToTranslate.wiki]]
-    - [[For Developers|HowToContribute.wiki]]
+    - [For Translators](https://ipt.gbif.org/manual/en/ipt/2.4/translations)
+    - [For Developers](https://ipt.gbif.org/manual/en/ipt/2.4/developer-guide)
 + Other Resources & Tutorials
-    - [[Server Preparation|IPTServerPreparation.wiki]]
-      - [[Install Tomcat on Mac OS X|TomcatInstallationMacOSX.wiki]]
-      - [[Install Tomcat on Windows 7|TomcatInstallationWindows7.wiki]]
-      - [[Install Tomcat on Windows 8|TomcatInstallationWindows8.wiki]]
-      - [[Install Tomcat on Linux|TomcatInstallationLinux.wiki]]
-    - [[Supported Databases|IPT2DatabaseConnection.wiki]]
-    - [[Dataset Versioning Policy|IPT2Versioning.wiki]]
-    - [[Dataset Citation Format|IPT2Citation.wiki]]
-    - [[DataCite to EML mappings|IPT2DataCiteMappings.wiki]]
-    - [[DOI Workflows|IPT2DOIWorkflow.wiki]]
-    - [[How To Apply a License|IPT2ApplyingLicense.wiki]]
-    - [[How to write your own EML XML file|How-to-write-your-own-EML-XML-file]]
-    - [[DarwinCore|DarwinCore.wiki]]
-    - [[Data Preparation|DataPreparation.wiki]]
-    - [[Occurrence Resource Tutorial|TutorialOccurrenceResource.wiki]]
+    - [Server Preparation](https://ipt.gbif.org/manual/en/ipt/2.4/getting-started#install-the-ipt)
+      - [Install Tomcat on Windows 8](https://ipt.gbif.org/manual/en/ipt/2.4/tomcat-installation-windows)
+      - [Install Tomcat on Linux](https://ipt.gbif.org/manual/en/ipt/2.4/tomcat-installation-linux)
+    - [Supported Databases](https://ipt.gbif.org/manual/en/ipt/2.4/database-connection)
+    - [Dataset Versioning Policy](https://ipt.gbif.org/manual/en/ipt/2.4/versioning)
+    - [Dataset Citation Format](https://ipt.gbif.org/manual/en/ipt/2.4/citation)
+    - [DataCite to EML mappings](https://ipt.gbif.org/manual/en/ipt/2.4/datacite-mappings)
+    - [DOI Workflows](https://ipt.gbif.org/manual/en/ipt/2.4/doi-workflow)
+    - [How To Apply a License](https://ipt.gbif.org/manual/en/ipt/2.4/applying-license)
+    - [How to write your own EML XML file](https://ipt.gbif.org/manual/en/ipt/2.5/gbif-metadata-profile)
+    - [DarwinCore](https://ipt.gbif.org/manual/en/ipt/2.5/dwca-guide)
+    - [Data Preparation](https://ipt.gbif.org/manual/en/ipt/2.5/data-preparation)
+    - [Occurrence Resource Tutorial](TutorialOccurrenceResource.wiki)
