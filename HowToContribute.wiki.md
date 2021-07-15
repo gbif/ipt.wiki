@@ -1,6 +1,6 @@
 # How to Contribute
 
-**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/developer-guide).**
+**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/en/ipt/2.5/developer-guide).**
 
 ## Table of Contents
 + [[Introduction|HowToContribute.wiki#introduction]]

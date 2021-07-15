@@ -2,7 +2,7 @@
 
 # How To Add a New License
 
-**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/license).**
+**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/en/ipt/2.5/license).**
 
 ## Introduction
 

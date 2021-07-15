@@ -1,7 +1,7 @@
 # IPT Statistics
 _Last updated 7 December, 2017._
 
-**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/statistics).**
+**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/en/ipt/2.5/statistics).**
 
 ## Table of Contents
 + [[Introduction|Stats#introduction]]

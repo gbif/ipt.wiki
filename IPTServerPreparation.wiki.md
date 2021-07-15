@@ -1,6 +1,6 @@
 # How To Prepare Your IPT Server
 
-**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/installation).**
+**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/en/ipt/2.5/installation).**
 
 ## Introduction
 

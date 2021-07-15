@@ -1,6 +1,6 @@
 # Install Tomcat on Linux
 
-**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/tomcat-installation-linux).**
+**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/en/ipt/2.5/tomcat-installation-linux).**
 
 Tomcat is usually installed using distribution packages.
 

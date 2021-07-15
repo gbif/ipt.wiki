@@ -1,6 +1,6 @@
 # How To Apply a License To a Dataset
 
-**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/applying-license).**
+**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/en/ipt/2.5/applying-license).**
 
 ## Table of Contents
 + [[Introduction| IPT2ApplyingLicense.wiki#introduction]]

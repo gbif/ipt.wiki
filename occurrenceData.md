@@ -6,7 +6,7 @@
 
 # Occurrence Data
 
-**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/occurrence-data).**
+**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/en/ipt/2.5/occurrence-data).**
 
 ## Table of contents
 + [Introduction](occurrenceData#introduction)

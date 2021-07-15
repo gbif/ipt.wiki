@@ -1,6 +1,6 @@
 # IPT Dataset Versioning Policy
 
-**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/versioning).**
+**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/en/ipt/2.5/versioning).**
 
 ## Table of Contents
 + [[Introduction|IPT2Versioning.wiki#introduction]]

@@ -1,6 +1,6 @@
 # The IPT User Manual – Administration Menu
 
-**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/administration).**
+**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/en/ipt/2.5/administration).**
 
 This is a section of the main [[IPT Manual|IPT2ManualNotes.wiki]]
 

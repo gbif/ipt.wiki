@@ -1,6 +1,6 @@
 # Best Practices in Publishing Species Checklists
 
-**This IPT wiki is no longer maintained.  Please refer to the same page in the [IPT User Manual](https://ipt.gbif.org/manual/best-practices-checklists)**
+**This IPT wiki is no longer maintained.  Please refer to the same page in the [IPT User Manual](https://ipt.gbif.org/manual/en/ipt/2.5/best-practices-checklists)**
 
 <sup>Version 2.0</sup>
 

@@ -1,6 +1,6 @@
 # Roadmap - what's next?
 
-**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/releases).**
+**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/en/ipt/2.5/releases).**
 
 As of July 2019 there were more than [100 open issues](https://github.com/gbif/ipt/issues "Link to open IPT issues"). Weigh in on existing issues with a "thumbs-up", or submit a new feature request for functionality you would like to see implemented.
 

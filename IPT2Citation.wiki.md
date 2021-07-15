@@ -1,6 +1,6 @@
 # IPT Citation Format
 
-**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/citation).**
+**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/en/ipt/2.5/citation).**
 
 **Note that the citation format used in the IPT is not used by GBIF.org.  See https://www.gbif.org/faq?q=citation for background information on this.**
 

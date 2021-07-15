@@ -1,6 +1,6 @@
 # How to Style Your IPT
 
-**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/customization).**
+**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/en/ipt/2.5/customization).**
 
 ## Table of Contents
 + [[Introduction|IPT2Customization.wiki#introduction]]

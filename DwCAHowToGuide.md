@@ -1,6 +1,6 @@
 # Darwin Core Archives – How-to Guide
 
-**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/dwca-guide).**
+**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/en/ipt/2.5/dwca-guide).**
 
 <sup>Version 2.1</sup>
 

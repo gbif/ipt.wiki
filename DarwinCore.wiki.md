@@ -1,4 +1,4 @@
-**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/darwin-core).**
+**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/en/ipt/2.5/darwin-core).**
 
 # Introduction
 Darwin Core is a [TDWG](http://www.tdwg.org/activities/darwincore/) standard, which is based on the ideas of the popular [terms from the Dublin Core Metadata Initiative](http://dublincore.org/documents/dcmi-terms/).

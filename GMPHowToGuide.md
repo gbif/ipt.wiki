@@ -1,6 +1,6 @@
 # GBIF Metadata Profile – How-to Guide
 
-**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/gbif-metadata-profile).**
+**This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/en/ipt/2.5/gbif-metadata-profile).**
 
 <sup>Version 2.0</sup>
 
