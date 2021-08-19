@@ -2,7 +2,7 @@
 
 **This IPT wiki is no longer maintained.  Please refer to this page in the [IPT User Manual](https://ipt.gbif.org/manual/en/ipt/2.5/best-practices-sampling-event-data).**
 
-<sup>Version 3.0</sup>
+<sup>Version 2.1</sup>
 
 ## Document control
 
@@ -10,7 +10,7 @@
 |---------|-------------------------|-----------------|--------------|
 | [1.0](http://links.gbif.org/ipt-sample-data-primer)   | Release Version         | 2015    | Éamonn Ó Tuama |
 | 2.0 | Transferred to wiki, major changes | May 2017   | Kyle Braak |
-| 3.0 | Minor changes, clean up | Aug 2018   | Marie Grosjean |
+| 2.1 | Minor changes, clean up | Aug 2018   | Marie Grosjean |
 
 ## Table of content
 
