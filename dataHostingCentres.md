@@ -167,7 +167,7 @@ The [GBIF Spain IPT](http://www.gbif.es/ipt/) is recognized as a repository in [
 
 ## Taiwan
 
-The [Taiwan Biodiversity Information Facility (TaiBIF)](http://www.taibif.tw/en) provides helpdesk support to new publishers in Taiwan, and hosting support for datasets on the [TaiBIF IPT](http://ipt.taibif.tw/). Please contact Melissa Liu <melissaliu0520@gmail.com> for assistance. 
+The [Taiwan Biodiversity Information Facility (TaiBIF)](https://portal.taibif.tw/) provides helpdesk support to new publishers in Taiwan, and hosting support for datasets on the [TaiBIF IPT](http://ipt.taibif.tw/). Please contact Melissa Liu <melissaliu0520@gmail.com> for assistance. 
 
 ## USA
 
