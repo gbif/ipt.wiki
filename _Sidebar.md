@@ -6,7 +6,6 @@ _[Para la versión en español](https://ipt.gbif.org/manual/es/)_
 + [User Manual](https://ipt.gbif.org/manual/en/ipt/latest/)
   + [Table of Contents](https://ipt.gbif.org/manual/en/ipt/latest/)
   + [Getting Started Guide](https://ipt.gbif.org/manual/en/ipt/latest/getting-started)
-  + [Quick Reference Guide](https://ipt.gbif.org/manual/en/ipt/latest/quick-reference-guide)
   + [Manage Resources Menu](https://ipt.gbif.org/manual/en/ipt/latest/manage-resources)
   + [Administration Menu](https://ipt.gbif.org/manual/en/ipt/latest/administration)
 + [How to Publish Guide](https://ipt.gbif.org/manual/en/ipt/latest/how-to-publish)
